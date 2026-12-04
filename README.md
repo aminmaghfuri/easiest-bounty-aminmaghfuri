@@ -6,9 +6,9 @@
 
 Entry for the make.fun bounty [The Easiest Bounty in the World](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b).
 
-The entry is one word: **hush**.
+The entry is one word: **aftermath**.
 
-Saying it makes the room go quiet — the word performs itself.
+It names what is left when the noise is gone.
 
 ## Run
 
@@ -16,4 +16,4 @@ Saying it makes the room go quiet — the word performs itself.
 python3 main.py
 ```
 
-Writes `hush` (4 bytes, no trailing newline) to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
+Writes `aftermath` (9 bytes, no trailing newline) to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
